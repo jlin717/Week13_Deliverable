@@ -12,3 +12,4 @@ C:\Users\Jessica L\Projects\Week13_Deliverable\obj\Debug\net10.0\refint\Week13_D
 C:\Users\Jessica L\Projects\Week13_Deliverable\obj\Debug\net10.0\Week13_Deliverable.pdb
 C:\Users\Jessica L\Projects\Week13_Deliverable\obj\Debug\net10.0\Week13_Deliverable.genruntimeconfig.cache
 C:\Users\Jessica L\Projects\Week13_Deliverable\obj\Debug\net10.0\ref\Week13_Deliverable.dll
+C:\Users\Jessica L\Projects\Week13_Deliverable\obj\Debug\net10.0\Week13_Deliverable.sourcelink.json

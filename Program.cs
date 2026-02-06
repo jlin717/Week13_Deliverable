@@ -23,7 +23,7 @@ namespace Week12_Deliverable
         public required string URL { get; set; } = string.Empty;
         
         public PokemonRarity Rarity { get; set; }
-        public DateTimeOffset DateRetrieved = DateTimeOffset.Now;
+        public DateTimeOffset DateRetrieved { get; set; } = DateTimeOffset.Now;
     }
 
     public class PokemonResponse
@@ -54,7 +54,7 @@ namespace Week12_Deliverable
                     foreach (Pokemon pokemon in pokemonResponse.Results)
                     {
                         pokemon.Rarity = (PokemonRarity)rarityValues.GetValue(rng.Next(rarityValues.Length));
-                        Console.WriteLine($"Pokemon Name = {pokemon.Name}");
+                        Console.WriteLine($"Pokemon Name = {pokemon.Name} | Rarity: {pokemon.Rarity} | Retrieved: {pokemon.DateRetrieved}");
                     }
                 }
             }
